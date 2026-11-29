@@ -1,0 +1,1812 @@
+{
+ "kind": "github",
+ "repo": "https://github.com/tonylook/managents",
+ "commit": "cbe570a2757b17b85899eb069367420c6001057a",
+ "tree": "ea0b9a2395ab5afd7bb63c046fa8a3c1428d7aa3",
+ "commit_date": "2026-11-09T22:31:30Z",
+ "files": [
+  {
+   "path": ".clang-format",
+   "bytes": 336,
+   "git_blob_sha": "99a5f4f5962c85c32dd059bb82452515dee09c1b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f07a14bece3744ee2e58a786f796d51fb685230b733bd9d403a552514a146ce6"
+  },
+  {
+   "path": ".editorconfig",
+   "bytes": 283,
+   "git_blob_sha": "ffcf4cc9d9da02ec509c270da01d98099898a7ca",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "90029402f48b3b8d0615cc2b43c174b32cd6628d2e839639e22c8271672f23f0"
+  },
+  {
+   "path": ".github/ISSUE_TEMPLATE/bug_report.yml",
+   "bytes": 1557,
+   "git_blob_sha": "e2d00e661e1a81acbb2fdc91d59b58c170ccb1f6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5ccea9426a6cfbc9eefcee352bcb0454edff8fe357e45af056c594c2fe7faa08"
+  },
+  {
+   "path": ".github/ISSUE_TEMPLATE/feature_request.yml",
+   "bytes": 389,
+   "git_blob_sha": "f4cef296565c43da0fcb7ab4f109dc0685fa368a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9ac1db63651417c717792a554c9e858139d440573dff3009a8e935a55a1f5d3c"
+  },
+  {
+   "path": ".github/dependabot.yml",
+   "bytes": 313,
+   "git_blob_sha": "11b61be3b9d6190f2d61761f9a40b18ef6b8126a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c9cf585ee77ad0b11715fc385407320de89e51271ae75e582f3ac3019263e7bc"
+  },
+  {
+   "path": ".github/pull_request_template.md",
+   "bytes": 499,
+   "git_blob_sha": "d944b5c71230e1ee4ddd0949adfca390ac53098b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0c509c334d866b56812bc0e7f21602020677089eca29d77f17bea0a3b40dac42"
+  },
+  {
+   "path": ".github/workflows/ci.yml",
+   "bytes": 3709,
+   "git_blob_sha": "51e0fb0585c70557ec82ad600bd32962ef8b94b0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a8a18bfd8cd9b545db5d67bb6a86f4c94022fb42e78f958b2a905682e1ceb36d"
+  },
+  {
+   "path": ".github/workflows/release.yml",
+   "bytes": 1734,
+   "git_blob_sha": "3d5215203fa8035abbd4cf95fc022e44a6e982dc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bf2d5cab7c5720bbdbd724d63f11ed87d3f0360f5fef92a79c0e5a29cad768f1"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 236,
+   "git_blob_sha": "f55264846cc26c6f639b5ea4c0ec19a8a6db4409",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bf74eed1d3ac096ef483b08446ccf3b87032f99ef1bd30e210b3ebe143b4279d"
+  },
+  {
+   "path": "AGENTS.md",
+   "bytes": 26019,
+   "git_blob_sha": "bb7ddffc20dd7c38d7d68d8d1582ef73c6b9cb9c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f12b0c7e22f17c9565243d434b09aafb5ebdef07a2f61f96f9574ec3b4667864"
+  },
+  {
+   "path": "CHANGELOG.md",
+   "bytes": 12697,
+   "git_blob_sha": "12a7e77a79cce24e6f9d6a10e2554415bcc44db2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ff319bbbbe29ac6ff57ecf53b2158529e05f182b3debbf193ee0f6e8980c4bcc"
+  },
+  {
+   "path": "CLAUDE.md",
+   "bytes": 11,
+   "git_blob_sha": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+  },
+  {
+   "path": "CONTRIBUTING.md",
+   "bytes": 9653,
+   "git_blob_sha": "7f248284f04fedc4c15df75d6ff270dcd320a369",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "df11cbde605ef83d5731a659c0fdfa8931ac5cbdd6398557ef5cdf30facc808e"
+  },
+  {
+   "path": "LICENSE",
+   "bytes": 1071,
+   "git_blob_sha": "f3ec6b4704f7507333d194b1947f1dba5c6066d3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c98e03a3d881eaf7383fab7b34594e4c4dc05122cee7b36453e6387c2152bab2"
+  },
+  {
+   "path": "Makefile",
+   "bytes": 11250,
+   "git_blob_sha": "e22af473154a3abc8ef66edd6f2e799981dff93d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d98a14506eb4419158dbf27eee55fcf4bc9d418476301d1b9b5c0a6401a93b57"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4239,
+   "git_blob_sha": "4415186bc81b22ee87d783eaaa06cff04082e749",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "92d4360f0b54cfda79d177d9cad415102405b52470dbdb6835fd3c5a9205a7e2"
+  },
+  {
+   "path": "SECURITY.md",
+   "bytes": 2147,
+   "git_blob_sha": "2253a7836d6f91ab81e2882367c4c1d61c6050fb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e2999e461f9eeaeca16d7d9de758ca56aa0270a9f179ba210bbc64fc77b2188b"
+  },
+  {
+   "path": "THIRD_PARTY_NOTICES.md",
+   "bytes": 9008,
+   "git_blob_sha": "bc9ff0771e85170bffd2c6f9c3b2346a325948a7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ae1aa7208b8567fbfa1bd668186a8e0f0f90df4520cb0af6b0b14e718481b4f0"
+  },
+  {
+   "path": "docs/adr/0001-record-architecture-decisions.md",
+   "bytes": 549,
+   "git_blob_sha": "448f5c572a873217a783df5ed4fc2288c9559019",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "100b64485ad696804801e2fd3dd5b448fa419c69f9e5f5e2b920c25a45c8b1ee"
+  },
+  {
+   "path": "docs/adr/0002-dumb-display-smart-helper.md",
+   "bytes": 1090,
+   "git_blob_sha": "176d5e4bc0737098104f08514258f22f9d278175",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "27e8e7b0f6d99c0c6ef1c0def96acfdc4652dc8feb1b37404125f61694f83d70"
+  },
+  {
+   "path": "docs/adr/0003-json-lines-over-usb-serial.md",
+   "bytes": 951,
+   "git_blob_sha": "ad2b86952331f13a7b8541ad481e3c9d29fa3222",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3389c03866b0ac53455aab75fe539260d0ae00e689c44f42ed669511c115fd08"
+  },
+  {
+   "path": "docs/adr/0004-firmware-stack.md",
+   "bytes": 1144,
+   "git_blob_sha": "c2081d628ed4554878554d4bd2aee3dd00a5f3de",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b0f15b71495c3bb54f45114778e63deb3d8208acd987ccff9426a84598a02792"
+  },
+  {
+   "path": "docs/adr/0005-helper-in-go.md",
+   "bytes": 815,
+   "git_blob_sha": "0d0baf983ea4e39c094d4b0c0de425152df65d0b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "db2a3db7b41b0a0d00e810b86192e0350ba0be75e4d416b09dd9d8b98b98e655"
+  },
+  {
+   "path": "docs/adr/0006-strip-rendering.md",
+   "bytes": 957,
+   "git_blob_sha": "bbaefb0abf2466297119f8e9c0e7cb329dec8962",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cc3ce6dceb20368b76c5bcdf4411671b55ee65315803f0eb52dc6ee09cdb9746"
+  },
+  {
+   "path": "docs/adr/0007-parametric-45-degree-enclosure.md",
+   "bytes": 1565,
+   "git_blob_sha": "983292ce0b222bc7a84fcced7f8dbcaae1fbea2e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "36468e93125ce60a642826ac684e36ad3b3ad2bb540f97d26ec90d0ff5cc4ac7"
+  },
+  {
+   "path": "docs/adr/0008-passive-first.md",
+   "bytes": 835,
+   "git_blob_sha": "c0dae190b6e3bb90611bd5520b730b2924a8ce36",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b5a332a423f0b3b2b13a69db416f8660c683d830a67c32ec3c8f42c19cd918b8"
+  },
+  {
+   "path": "docs/adr/0009-display-ui-rules.md",
+   "bytes": 2405,
+   "git_blob_sha": "0a53320e39b144fe19da91c288382f6b2b728dc8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ae4b063018e4572424615a4224662c16a04ce39bf6c28dd386b2e4d5cc560ec4"
+  },
+  {
+   "path": "docs/adr/0010-always-on-user-service.md",
+   "bytes": 4161,
+   "git_blob_sha": "91f9718f43be6cff943618aa86562849aa22ea79",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6315a8158313ec01f928868280c498530e9969f2a7e00845bc60d74896b2acac"
+  },
+  {
+   "path": "docs/adr/0011-host-renderer.md",
+   "bytes": 2785,
+   "git_blob_sha": "d190c2276ff6069d45f818ca6d386680d0cffe92",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "52a46b3d4bb54f1aea53694ee679483eeec88b4d8be1735cc837efd6fb4c2d1f"
+  },
+  {
+   "path": "docs/adr/0012-built-in-flasher.md",
+   "bytes": 3111,
+   "git_blob_sha": "1df38b9a29fc5f789aabadee5d83ddbd0dfab12d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "38af09eee2412267db133b11222421ec2a2c4fcd0c17fce5823fc7f9f6e72ee4"
+  },
+  {
+   "path": "docs/adr/0013-light-tray-and-stand-case.md",
+   "bytes": 2230,
+   "git_blob_sha": "d77934b7b30523f9525838336dec53fd543e323e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8917f348b3ad21e78666ae89f6c603b8322392e7ef381b8c8b08b9e2c5a4c008"
+  },
+  {
+   "path": "docs/adr/README.md",
+   "bytes": 1604,
+   "git_blob_sha": "e528092a82592b7c49d2f111c436cfc662d07d69",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ba2a81e52bd342eaadd95861fa201277e93afc794701255fd760e18869b22185"
+  },
+  {
+   "path": "docs/architecture.md",
+   "bytes": 9315,
+   "git_blob_sha": "6394140e23ff42ae0b0d55140e606a026b6d54e5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fad7579dbf581e8903acd7fa9a7d297d46f80071995defebc81e257d2152a00d"
+  },
+  {
+   "path": "docs/build.md",
+   "bytes": 4667,
+   "git_blob_sha": "b007702136aac4243a9b1a405b4aa78b8de5b6db",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5bf4c323075c90040cea14a850531b42e18518e4734fc68021c39c360949ba46"
+  },
+  {
+   "path": "docs/hardware.md",
+   "bytes": 5964,
+   "git_blob_sha": "d28d19a65ab6ab6ad3c3087ad90df8dde7ee5c14",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b45e1e9da036fcd1577a3daf38a46c4f656c76b03e81d7a2bdd5e800927f43f8"
+  },
+  {
+   "path": "docs/images/managents-desk.jpg",
+   "bytes": 431166,
+   "git_blob_sha": "920160e45b1a2676e83c982ff4196f9b965817fc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aa1edfa135302d3ddd8cb9e01be4363b47ad64477cc126ebdfe65531de0ea333"
+  },
+  {
+   "path": "docs/install.md",
+   "bytes": 3417,
+   "git_blob_sha": "e98c47ad1ebba33d1ae74ba5e5fb400af257a6d7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "265cca8e5b848d51a67eeb89cddf4168c30baaa3bb8852b63a0f20b929afd439"
+  },
+  {
+   "path": "docs/privacy.md",
+   "bytes": 950,
+   "git_blob_sha": "67af754baa491ef79e35abc6ee0d93c94e263a3e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "08883d06b5fff7b4bf17d8b3b5f901697abb2f23a56b4bcc55cce63332f05140"
+  },
+  {
+   "path": "docs/protocol.md",
+   "bytes": 7577,
+   "git_blob_sha": "6c7cb119a240f307ac49a1002e66a548e38fa1dd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7a463a155be8514a3bf350744929cb02f6609c793dbbbb7aedddf299d2b59e7a"
+  },
+  {
+   "path": "docs/roadmap.md",
+   "bytes": 3933,
+   "git_blob_sha": "294e48c8dd4365f89b620acd507a5a97591cbc2d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "feb5b69662da0aec663a9756a82fc673c27e7d78e2462667baa0ead08de2297c"
+  },
+  {
+   "path": "docs/screens/connecting.png",
+   "bytes": 2407,
+   "git_blob_sha": "1eda2ffd4d5275352a2dc8a8597260cc4e6d4b9a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1ad99fd231422d6e29fbdfe45befe5612674fa0b25d2beca7f2f3fe9e501c3b6"
+  },
+  {
+   "path": "docs/screens/edge-names-and-unknown-kind.png",
+   "bytes": 6562,
+   "git_blob_sha": "2c34ed8314019cee4961732b70a19d710c713ae6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "333b419106f6d3ecbc6e4d1b37bd5c110f87bd2ea620fdaed9dbe3fde20b9401"
+  },
+  {
+   "path": "docs/screens/empty.png",
+   "bytes": 2308,
+   "git_blob_sha": "00fbf9c9bfff4ea2d713f0c18a37f71157dc9f54",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2b9353928a2da54ee7fc439a595cef0d77091de9251b30cab6261e403d121310"
+  },
+  {
+   "path": "docs/screens/mixed-four-blink-dark.png",
+   "bytes": 7369,
+   "git_blob_sha": "67ee5f21de1ae22b68395cf76decca0eaea01182",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "03f7f7cf30dfb590565b8a4094286f3dbfccb75590f5f11fd7b57afa2678ffba"
+  },
+  {
+   "path": "docs/screens/mixed-four.png",
+   "bytes": 7361,
+   "git_blob_sha": "820a3c90a4cc55503370a087bd073de4fd849e1d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8d9ceeffb940f96affe879c3569ec3fbae230a276ddb6d100db789dc93f3f408"
+  },
+  {
+   "path": "docs/screens/one-working.png",
+   "bytes": 4134,
+   "git_blob_sha": "0267e5658495abe0894a44effc00f97653ce8e3b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "440a63027d4bd91fb6fc33784c607741aa6870232eba288f5d2a5e1f8287e98b"
+  },
+  {
+   "path": "docs/screens/reconnecting.png",
+   "bytes": 2534,
+   "git_blob_sha": "12c2a9634fde1b76e665dee67c4007e1b0c84370",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e174ccafdc98c343fbda657d7ae079dd7f3c9ddaffa6f91f9b219fe7610b245b"
+  },
+  {
+   "path": "docs/screens/setup-needed-portrait.png",
+   "bytes": 6692,
+   "git_blob_sha": "d5bed54b13ebb5751cf70c2e62aae7627229f534",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1086eebb43b7a2cb6758fa2f19d1d7ab7bc49120648158cbc66e34ddd98d1f82"
+  },
+  {
+   "path": "docs/screens/setup-needed.png",
+   "bytes": 6120,
+   "git_blob_sha": "40e610d1a61ecec7abb84fae9975522796b2c690",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aa572fd5f1ddba78c32d9aab18c75bdaffb20339a90442eb2a49f6f6f0f601d9"
+  },
+  {
+   "path": "docs/screens/showcase-portrait.png",
+   "bytes": 8698,
+   "git_blob_sha": "70dfe97842946dc372c881d27ee7cca48b1e30df",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "edbdec2084d2eb6f317aeb571e143014af9b3f445294a070db1d330f6c1fb2c5"
+  },
+  {
+   "path": "docs/screens/showcase.png",
+   "bytes": 8843,
+   "git_blob_sha": "20c982637124bde1f0bb2b3784a3f2c0fa5c377f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9ca729b59be64d1cf6e4889019203f63faededdbccc733ba50dff4d651356475"
+  },
+  {
+   "path": "docs/screens/showcase@2x.png",
+   "bytes": 21955,
+   "git_blob_sha": "46690af58403e2cfed62c8d569af9d893697ab6d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9d808cfa1fe7942fd5c82a3f18cbac79adfbcca88cb3b1335307b25ccd7121a9"
+  },
+  {
+   "path": "docs/screens/twelve-plus-more-page-2.png",
+   "bytes": 5758,
+   "git_blob_sha": "8a9f398b620984ea9aa490a939815a498d0f3f48",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eb1056e0fc60a5043603fcd1885a05b411fe553603f4adb1147e07e1e8237ee4"
+  },
+  {
+   "path": "docs/screens/twelve-plus-more.png",
+   "bytes": 8337,
+   "git_blob_sha": "69068a9874dbef17dc115bc1981315358f081f47",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e391b0560997523baea59339768a5d2c300c2ffed532dbdb04243d88efd8bb92"
+  },
+  {
+   "path": "docs/troubleshooting.md",
+   "bytes": 8738,
+   "git_blob_sha": "5ec4fe979bd9bd27c51c5caf57da25363356d34c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6e180c7f42e8180d8ea27757a00f3bf6e9b966a67c9725d738a34b72493d09e8"
+  },
+  {
+   "path": "docs/using.md",
+   "bytes": 2667,
+   "git_blob_sha": "ca7368cbb66bbef71c6c01c6f08dcf28b1be0471",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "44650593ec17eccd8e0a20fadacd813120bbfdf1a93ed85c7207a86dd9d4de56"
+  },
+  {
+   "path": "enclosure/README.md",
+   "bytes": 8849,
+   "git_blob_sha": "beeadb929be599a04fbe92057f2a911d4cbeb2c4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a8f82666fff810c544c73761ddfb951aa14197c9ccbe56a9814c87acd7f47a5b"
+  },
+  {
+   "path": "enclosure/images/assembly-side.png",
+   "bytes": 44980,
+   "git_blob_sha": "ff1026c07a120458be6d1d440dc208e86ef8cf8f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ca54cc3086903822f2f3de61063379c70b981acb1ac24dc05bbfd163a323290a"
+  },
+  {
+   "path": "enclosure/images/assembly.png",
+   "bytes": 60775,
+   "git_blob_sha": "f18f646e6d6259af1f404b89fcd7ba0bfe515eca",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fbab3e355780ab43e3464dc1b47a3c64c46fe233a9b8ab3c9f3474043b5710b9"
+  },
+  {
+   "path": "enclosure/images/bezel-print.png",
+   "bytes": 32836,
+   "git_blob_sha": "0043d473ec9d4963a01be6c3b0e2055dd65eeaa1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8974541070efa67067f64d20e1402230ee74d01b44bb7605bc7c614cdd1a3955"
+  },
+  {
+   "path": "enclosure/images/body.png",
+   "bytes": 40157,
+   "git_blob_sha": "1b3f7743a4b395760e423739909855f8416168a1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "418a40f074d73f1ca6a6881e93413b71b31a16555080f516f12cce1cf6532796"
+  },
+  {
+   "path": "enclosure/images/light-assembly.png",
+   "bytes": 55443,
+   "git_blob_sha": "b7de198fccbdb7c524155afdaf8aa861e1f0de68",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d66d30bb8b564f00ebd7c0931f9208e685c6f68f00ceb46e7fdefb026d9b70f4"
+  },
+  {
+   "path": "enclosure/images/stand.png",
+   "bytes": 34470,
+   "git_blob_sha": "d1006eb5d95f9a33fc237444eeb4dbcd937fef61",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "993bfa0e459ec5b038e4ef3874ee06a26e692d4f28cc7b46a283489745dc4df8"
+  },
+  {
+   "path": "enclosure/images/tray-print.png",
+   "bytes": 42304,
+   "git_blob_sha": "4cea6548f75a786eaebb91039a56f2a3113b9ecb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ab986e867eeb465d6f7e2e97d0b08d1ead4d9ea1fac230d02f5d8fc52bb170be"
+  },
+  {
+   "path": "enclosure/lib/e32r40t.scad",
+   "bytes": 5185,
+   "git_blob_sha": "126b1b5a349f8506f816d07822691e528645f422",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "37658af90218126b4b59a9df773750d7854356c100e7af7bee9835b8e1eb566f"
+  },
+  {
+   "path": "enclosure/managents_case.scad",
+   "bytes": 22478,
+   "git_blob_sha": "0c07a8547eacd2b793a12789b8d17feaa879f8d6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4dbb2796339958f768c8acb7c2075852ca94d5cb4d99b8ae7cf1a4d7d211459c"
+  },
+  {
+   "path": "enclosure/stl/managents-bezel.stl",
+   "bytes": 117484,
+   "git_blob_sha": "981e8ffa58d99f7a24b8a98f67e3073c563356e7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f6b097607731d5c6c94ef384ba8d8e0571809dd2af3070c074ff2988f70e1b64"
+  },
+  {
+   "path": "enclosure/stl/managents-body.stl",
+   "bytes": 249884,
+   "git_blob_sha": "d6d259a2bff27ff4a92417ec4d13c853a15fd178",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5cfc32c62727c254b0147e5a1e817f251ceeb12f894dbb18e8fa31ffbdfdea9a"
+  },
+  {
+   "path": "enclosure/stl/managents-stand.stl",
+   "bytes": 82984,
+   "git_blob_sha": "bad7038a3bf393906468b5ae080ade59f159c7f5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "334380a8d04c2ca815f511d3aef3304c464b11f97a8b1d31432615f8cacbb924"
+  },
+  {
+   "path": "enclosure/stl/managents-tray.stl",
+   "bytes": 226584,
+   "git_blob_sha": "d96305ccdc8fe8a4fcc6de3225d57bc6cf3d25c9",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aecd8aae4e3d9e8e045c17a677ad35c24d52f209f4a7f4675b20c53bb68d24bc"
+  },
+  {
+   "path": "firmware/README.md",
+   "bytes": 5396,
+   "git_blob_sha": "8ed2c15a556c2a915dffce8cce365d265708c073",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7597d5d8321e7a84898d4d796f082bd15b418d7ed19c83ee349957e58c72c9b4"
+  },
+  {
+   "path": "firmware/lib/core/library.json",
+   "bytes": 332,
+   "git_blob_sha": "a0cffe679408e279b1b08443bbc0500942a06507",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5dcc38a499bb4da8edb6e050e4bb8b702bec2800cd424874ce7bf4d570a61c5b"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/application.cpp",
+   "bytes": 4625,
+   "git_blob_sha": "0109a291a3d44bd7dcda3cd885988ff20fb44b42",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3f06cfe47bbcb224f00c83d110111d44fa3219e60985dcbcab91542ad8a0cf15"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/application.hpp",
+   "bytes": 3728,
+   "git_blob_sha": "b594c45af873bf89115cad1388b2f3cc408c4a67",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a3ead630341dca12ae6d8e4cf07aea4549ec7927ec0812c6aebf3be474892369"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/fixed_string.hpp",
+   "bytes": 1858,
+   "git_blob_sha": "9c73c5658ae12e20b8a74514b75d099c3a2917de",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2a2dc9ae65ad6eb2da8d1665ff52365d88e7aad4c8b80853d00ceb2f4d35d7a3"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/format.cpp",
+   "bytes": 4659,
+   "git_blob_sha": "8427f9fb1d5a2981839dee14799fe1d94be0569a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d42be56212d97d7d45858f889c2659003ebb764465707769eb6819ac944c06c7"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/format.hpp",
+   "bytes": 973,
+   "git_blob_sha": "954d8a5d80fc8671740c78724c52c0d36347d585",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "88799bb4d80bae5d3cbfb111ce35c3cccd75bee1aac82b86f4a42df90f1e5c9f"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/grid_layout.cpp",
+   "bytes": 2640,
+   "git_blob_sha": "8eae915823bdfa5421b2e68e101e53ed25292324",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b20c097373fe40d77878f4ed78d832e2456ceba126d4ed20a75661d873e9c874"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/grid_layout.hpp",
+   "bytes": 1038,
+   "git_blob_sha": "26f2b9840da3466055dbe0861ffeace5c15e56cf",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1e93df97647275e2d9ae277285488f332c36eff0a2694cd05f1a0229f552f0be"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/line_assembler.cpp",
+   "bytes": 765,
+   "git_blob_sha": "8d3abdb266e91980182338cc3996bd42dc72c294",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b315f05ceebcd721244a783b77c34795dba04093869f17bc9ebc0a7f247f90dc"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/line_assembler.hpp",
+   "bytes": 865,
+   "git_blob_sha": "d9e86f8a792c39fed78e4567f6abd642e7527888",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ddb54cc7fe0ca738a08b3c9cda650eae17db4bb9be28d03a73065f83bfca491f"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/model.hpp",
+   "bytes": 2230,
+   "git_blob_sha": "381d98cbe81caf3282f720809dae44b201aa1712",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "238f6f479bad063a2bfde91b61f848c708300d57c282b5ac21ba185ba99e3dd4"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/pager.cpp",
+   "bytes": 1218,
+   "git_blob_sha": "d5f3c4661faf97d19c83352fbbe34a7d9deabab8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "398f49591216cf5e28e5dcb45fe8ca3f06ac0e99ec2f8f1d1c21500526af7a12"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/pager.hpp",
+   "bytes": 1835,
+   "git_blob_sha": "6950dca9e3c24f136e58b3e6d827f7ed93349f10",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b2d1a07876b0e81f03fd5d484e97723274a1bf923cde4a75c41d985a8ea1e908"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/ports.hpp",
+   "bytes": 1257,
+   "git_blob_sha": "b5cc0a65fec154488165d690ec5a2a490f7dbb57",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9d78c9ed723b3a4dd2a949d8fe49edb2653ee6a506a24851756d847f0cce304a"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/protocol.cpp",
+   "bytes": 5732,
+   "git_blob_sha": "54784c74b9b26eb1c52c972d8b8419e2e110600d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "33e52791624022c4051b5cad18049dbfc0808a2c54e350920f78d8f5b400b9a5"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/protocol.hpp",
+   "bytes": 1301,
+   "git_blob_sha": "a41e40067521ca76d00c242ad7a4934e7205b64a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "736bc4f96c9fa3fe64564e67d7da9de64c510bf27602ce90adc0b904205ecaf1"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/scene.cpp",
+   "bytes": 4327,
+   "git_blob_sha": "dcf75a423efbfdf6da6b7115669643f3a881d5ea",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bd4e130c4b7d6c23790b72236709d26a87dcfefb1705d30dfc4918a2bd7c80d6"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/scene.hpp",
+   "bytes": 5427,
+   "git_blob_sha": "5318bc0eb5bcc3cb251689fcd9b7467ee790d9bd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "000198116be712a44174a0293fef185d4824f72b428c24b8149ee13d9e274a7a"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/text_fit.cpp",
+   "bytes": 5924,
+   "git_blob_sha": "7a6252f4f70591eccb0e3af04b41eab9ba8252d5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "127a3b2c0b59ac9f934f2cac26c1fd76e8d34991321a5731292d3e3a6f907ba9"
+  },
+  {
+   "path": "firmware/lib/core/src/managents/core/text_fit.hpp",
+   "bytes": 2008,
+   "git_blob_sha": "492770baa259ea544aa80963240087c70edd1bdb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0afc84f423fadc8c41efd3f7ebb307f9752a25612b969cdbf9bf64d4c5e8b8a2"
+  },
+  {
+   "path": "firmware/platformio.ini",
+   "bytes": 2422,
+   "git_blob_sha": "bdb366866772c7fc1176b2722d3d0d501e407135",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9316150f6a6d009718e29cac3091faf6c400f4ec7d17f0d076f0305759a8d94d"
+  },
+  {
+   "path": "firmware/scripts/codex_logo.py",
+   "bytes": 9006,
+   "git_blob_sha": "42909e969f667da6a3e235904b52b3e46bf62fac",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "647edf8730e12617f656c894cc8e02dbac5d32440df3253e7dd179a51701f3df"
+  },
+  {
+   "path": "firmware/scripts/merge_image.py",
+   "bytes": 1333,
+   "git_blob_sha": "21b97c19d19056c3c0af0f414328767ff7e354c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3b13089576ac8672b8f183b1a12bc9276a138b42d875a9a6b9f85eccee711278"
+  },
+  {
+   "path": "firmware/scripts/version.py",
+   "bytes": 1369,
+   "git_blob_sha": "603906cd68b939134df8b029296a6236e24aea3c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f8de5ee5948058fd9c5d7db58d87b7e406f261232921cf03753271a5e3301821"
+  },
+  {
+   "path": "firmware/sim/headless/SDL2/SDL.h",
+   "bytes": 1503,
+   "git_blob_sha": "c9f6ea93bd46de18a1b2376a1a2fbd5f5903b030",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "71e0707807c354aed579f2bf8d3391c4726de690808c05e7ce0ba4430352b547"
+  },
+  {
+   "path": "firmware/sim/headless/SDL2/SDL_main.h",
+   "bytes": 86,
+   "git_blob_sha": "5d4735e48f60a4241fb8301926bcc526c1753e0e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e6d465ea9896bed41b85babde728be36a47efb9eaf6001f843a5f2b5384ea365"
+  },
+  {
+   "path": "firmware/sim/headless/platform.cpp",
+   "bytes": 3257,
+   "git_blob_sha": "07986e7b16d099455a5d902b872bb1740cdd4120",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6b72442384ceda4864b66f48406cf4d4626bea31423d694a1132b550ee422dd5"
+  },
+  {
+   "path": "firmware/sim/main.cpp",
+   "bytes": 8713,
+   "git_blob_sha": "fb4cb5adca484ae5ce40f56a526b6c39618624fd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c32ff242372c004aeb728df7f89b5a0e10a4c365185fc5e3dd87863ff57452fa"
+  },
+  {
+   "path": "firmware/src/adapters/lgfx_display.cpp",
+   "bytes": 1570,
+   "git_blob_sha": "eab98062904d674b6052941de48cefd7136c81cb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "11ff6b9eced85e5a49a8a89f42f43df53038f7fc56122be59fdf40b8ed33cb66"
+  },
+  {
+   "path": "firmware/src/adapters/lgfx_display.hpp",
+   "bytes": 1528,
+   "git_blob_sha": "95fe20a9d534ebba48c53ce779b777c2a0ff44a3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1433c89dfefb86751026b0bfd8b2f4d4e3ca71576c8bc33d288c336b0086832c"
+  },
+  {
+   "path": "firmware/src/adapters/rgb_led_indicator.cpp",
+   "bytes": 1815,
+   "git_blob_sha": "032f0ac5118a7e3c715bc29f48e952e4aab59e51",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "cc7a7480efaff7dc1bb04fc67cfe20f17bb0d3e030cd4376794911600a083bab"
+  },
+  {
+   "path": "firmware/src/adapters/rgb_led_indicator.hpp",
+   "bytes": 1145,
+   "git_blob_sha": "f031c713a4043649899a4a13f10cba9f2812c7da",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0c6fb18a76869ab37b379ed10c8b485b172099dab87fd85c97d848a1490a0472"
+  },
+  {
+   "path": "firmware/src/adapters/serial_host_link.hpp",
+   "bytes": 498,
+   "git_blob_sha": "d23fbe81a5468e6436f74bcd48d585cd784007eb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "dbfc42c2ee2ac8f89c1c7cfcaf4626f949346f4cd242df63687a93c0d8112ba9"
+  },
+  {
+   "path": "firmware/src/adapters/touch_sensor.hpp",
+   "bytes": 517,
+   "git_blob_sha": "b84cb16863de9beb4fcd75ca0ff3a0bf6c8324f8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7e5d2abe04686d282efe3dd2c58078dda5a84d443e541ef176533d6fd58d914d"
+  },
+  {
+   "path": "firmware/src/board/e32r40t.hpp",
+   "bytes": 3908,
+   "git_blob_sha": "83bab62f2f56a64ac2617a7f0a019a1d4039c3da",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "518db8af7572bc8c1317620fb45a349c8b5098a642eafd82d4352a0ae9f73a95"
+  },
+  {
+   "path": "firmware/src/config.hpp",
+   "bytes": 2718,
+   "git_blob_sha": "1b63d077f380a58c985760abeb663b8fd73b9ab5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3fea51d8b23af9bdae79365e577fd4e9b517eb635b1ab13ac3a4b471d1dafa82"
+  },
+  {
+   "path": "firmware/src/main.cpp",
+   "bytes": 2601,
+   "git_blob_sha": "c881a955e93ffbfbca7dbc91532cfac211b7813a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "603f30e489cd7c8629c7429c30a7f87cc9f5cb497aff4d59d30c8c2841e11af5"
+  },
+  {
+   "path": "firmware/src/ui/codex_logo.hpp",
+   "bytes": 42112,
+   "git_blob_sha": "9afdd3fe836abe05cf3694d02db66f0813a13e1b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "aa3e94ca2056b1966f8fd8548fc43107e191e07e42ca18515a19d43d965d6fb7"
+  },
+  {
+   "path": "firmware/src/ui/logos.cpp",
+   "bytes": 7224,
+   "git_blob_sha": "5b1c3f1d1277d57ff79c043a2632d4a24baa88d8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8630c976afbe311d819eca307bdd75336ce8ebddee066f1b9b8d2c310ae29e44"
+  },
+  {
+   "path": "firmware/src/ui/logos.hpp",
+   "bytes": 605,
+   "git_blob_sha": "a72b4642df6072a4c2476f8a7b914b2ef4d36797",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "5962e2901e53ea09232830ba8e6a1cdd87881fd03d24176305b6cfd9f1cd67a2"
+  },
+  {
+   "path": "firmware/src/ui/scene_painter.cpp",
+   "bytes": 11025,
+   "git_blob_sha": "04f08bf2997f0f031a5234abf2e9784e5c335c81",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e33b7efe822ea3e91e4bdea82538884fc0bba6783894cda790c148dccbddebab"
+  },
+  {
+   "path": "firmware/src/ui/scene_painter.hpp",
+   "bytes": 1707,
+   "git_blob_sha": "bd86d3c7c891c5f04d5b4487b0232a1e06c40d3a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "87069cb92776f4ac3093ba919638c0eabebb2f18c36c062f6848cbf785d259c1"
+  },
+  {
+   "path": "firmware/src/ui/text.cpp",
+   "bytes": 807,
+   "git_blob_sha": "599792ac223df9677f7d1a61ee242e587362eae3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "1fcd60abf8914ffc77e1571907015b2d3eca16ae6afdd36bb7633a58fc4496be"
+  },
+  {
+   "path": "firmware/src/ui/text.hpp",
+   "bytes": 1384,
+   "git_blob_sha": "66ea5df02d2b84c875584b0304c3473da054f52e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6d6d3c6be7deb0f8a019f9e7a6df664fc24400bf9dd90af767409a9c2b4301e9"
+  },
+  {
+   "path": "firmware/src/ui/theme.hpp",
+   "bytes": 3357,
+   "git_blob_sha": "46a251da1de32ad269a8bda179cfc08b461ace9c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7659fc06e1aa2dbd693959b64ebaef00ba61f3fa79866161c5126c1d1bf2aa8b"
+  },
+  {
+   "path": "firmware/test/test_application/test_main.cpp",
+   "bytes": 13484,
+   "git_blob_sha": "a001e676cbdebc844ecdab2ca21fa634dd25f0f8",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7e45a5ed28f4dac341197eee3199c9edfc312ff5c627c4c40ebb7d019af981c5"
+  },
+  {
+   "path": "firmware/test/test_contract/test_main.cpp",
+   "bytes": 2932,
+   "git_blob_sha": "ace72434184a736691c5d7f722fc8efef429fe52",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "90209f0d3b7b659360c13ad4e5dbe5732ddb4c0338815cb66d5c0d4cfce2100d"
+  },
+  {
+   "path": "firmware/test/test_fixed_string/test_main.cpp",
+   "bytes": 3085,
+   "git_blob_sha": "f4e032a81bc4c35c2e82ae0e800a2049ad482435",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2eaa7e230ee4b493e26de785cc4b93085bc46660f2c08631e9bc7ace96ac8e07"
+  },
+  {
+   "path": "firmware/test/test_format/test_main.cpp",
+   "bytes": 3489,
+   "git_blob_sha": "e11237a8abd46e2dc858fcc70d65183de840f9fd",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "57b19bd554c82979b6a4739206a4720ef226e7e08e87a72a450bd5db56c7309f"
+  },
+  {
+   "path": "firmware/test/test_grid_layout/test_main.cpp",
+   "bytes": 2777,
+   "git_blob_sha": "7eaa18463c64dcb049369769345a2af544dbe154",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eed10c87380c953502a2ee4dceb7a846b89b90729c07b42c8f8e7b92aff215ae"
+  },
+  {
+   "path": "firmware/test/test_line_assembler/test_main.cpp",
+   "bytes": 2417,
+   "git_blob_sha": "f8454565b0d152d4cc169cdb9bcf679717a69a90",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "58e491acfb0811a4c47ad526bc021ac3d52d40e42f3a672c6e606a333849c8bc"
+  },
+  {
+   "path": "firmware/test/test_pager/test_main.cpp",
+   "bytes": 2755,
+   "git_blob_sha": "2d30d39bfd68648eac7260760123d4aa8a1e41d1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d2b32bf625db6ba116d3b6cfbf782e227de4409ffdea3e5b662bebf0e6b986ff"
+  },
+  {
+   "path": "firmware/test/test_protocol/test_main.cpp",
+   "bytes": 7965,
+   "git_blob_sha": "ad2fcd29760880a693747425517beca20c7452b7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "70b0cd0bdd34340794072c256354029ad34b208670d6df7287ddf8f16e7940ae"
+  },
+  {
+   "path": "firmware/test/test_robustness/test_main.cpp",
+   "bytes": 5320,
+   "git_blob_sha": "e2e8e55d6b9c85ea9d10f23efc7b580ac3a55340",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e45236d3a9f34b94f4fcd7efaae2e7a2e1ffdbd04e9b7a3e87cd9e97f4271820"
+  },
+  {
+   "path": "firmware/test/test_scene/test_main.cpp",
+   "bytes": 7502,
+   "git_blob_sha": "04a7f03afe1f2a61fb30eda02d9dbe938dc2a030",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3ac4315db50d36d0db81305b12e04f9854e1566f7fe66e49e919e51952b56045"
+  },
+  {
+   "path": "firmware/test/test_text_fit/test_main.cpp",
+   "bytes": 4535,
+   "git_blob_sha": "912350a3191eba5ea225bb5f29f0d1d848672666",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d826aafdeb932c97583cc63ddb4013664853a5d5c9687a55084cde4f71637c21"
+  },
+  {
+   "path": "helper/README.md",
+   "bytes": 11558,
+   "git_blob_sha": "32b733a4c7465feebf33452b5042aeeae094196e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fd08e40926be597c34c6af91bf8c11b5205777a01cdda4667a01d07c69fe2931"
+  },
+  {
+   "path": "helper/cmd/managents/commands.go",
+   "bytes": 7570,
+   "git_blob_sha": "ba4d930bacd23c59589027e78d143a7918f55fee",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "954fe99a84f4a1ef5257eb95165ec4241c69225dd939378a34aa56522775af3b"
+  },
+  {
+   "path": "helper/cmd/managents/commands_test.go",
+   "bytes": 4570,
+   "git_blob_sha": "27ba624a3634f12085d3f9c0eef63952510dff01",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eaff92eaa3b56c685ad51381a8a44cc31ea11999081ed538b769f95d4e8fd0b9"
+  },
+  {
+   "path": "helper/cmd/managents/flash.go",
+   "bytes": 8536,
+   "git_blob_sha": "2cc2283adda2d2827ce20931b76fe956019ac435",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "42adbd7537687f950882f19a2215182a9165c5c18f26a51eacc0338e04598dfd"
+  },
+  {
+   "path": "helper/cmd/managents/flash_test.go",
+   "bytes": 7648,
+   "git_blob_sha": "76ab998692bec27b0c5364d13cf1f9b6279536d1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7e08c0a1572d0a9d58cd66a6c04dd30782a99d3e16b8e332415fb3b2e98b8a68"
+  },
+  {
+   "path": "helper/cmd/managents/log.go",
+   "bytes": 3412,
+   "git_blob_sha": "e34c1fbf74b1417e4350f5d0438c523695f577f4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ab449a73724203127f798571e72e05184b947dc2b632f9243160579ddc0f6e26"
+  },
+  {
+   "path": "helper/cmd/managents/log_test.go",
+   "bytes": 3580,
+   "git_blob_sha": "f7ee38a02b5767d1f05b590e993d42f4b55ef2fb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "25d68e5ebec63021c08c3f5d0c8ba39a4c954e310a4dc4b933bef66f5c8605d2"
+  },
+  {
+   "path": "helper/cmd/managents/main.go",
+   "bytes": 5283,
+   "git_blob_sha": "6299b14ffbe49fd9f225c39baf1f350fb84ff89c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ef8f928db4f818433dc1e3f0df022064131f3c714773c65cecdba6e0fb1afcda"
+  },
+  {
+   "path": "helper/cmd/managents/main_test.go",
+   "bytes": 3629,
+   "git_blob_sha": "db32ef9c6f50da9e973a47c58a5b1578ed92b1a5",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "8f9cd2ad90a930479087102d7287b8fc00644a719f93b3a6a03fe664e17c2bf6"
+  },
+  {
+   "path": "helper/cmd/managents/service.go",
+   "bytes": 6776,
+   "git_blob_sha": "4dc1539d91f77c7aa7bd43821fb430a72e496f1c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "25fa94b1171a4f8876ca28f0f1bbe95846b5a0cc3eb7a9c401d3bf3c4c672793"
+  },
+  {
+   "path": "helper/cmd/managents/service_test.go",
+   "bytes": 3477,
+   "git_blob_sha": "311344bb5c8a06280af1db363e5d863d5accb50f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3db01546e48df5acec927ca7b9672ae258ab75b2b73cd143e23bddc697b66592"
+  },
+  {
+   "path": "helper/go.mod",
+   "bytes": 1599,
+   "git_blob_sha": "88e431a5b16d882ec5ac3399c331a8618ca9228c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6d868caa7af4d26d78c3ebd16aef5d28ad82f350cb8dcdc0c7829706eee8601e"
+  },
+  {
+   "path": "helper/go.sum",
+   "bytes": 9059,
+   "git_blob_sha": "04202a217126e32fa6d96f39e0daeedaa97465a1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a520212c934ebc2cb0b997c423c5e829f9f011c74f29ded178ba0419b5d9892"
+  },
+  {
+   "path": "helper/internal/agent/agent.go",
+   "bytes": 1882,
+   "git_blob_sha": "bc3a6747e8f0c8890af7ae8cc52d24470165371c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f897644dd2ea17fcbef1e7effadb0ad2046e79b74c78141e615940e65fc9d609"
+  },
+  {
+   "path": "helper/internal/agent/arrange.go",
+   "bytes": 3180,
+   "git_blob_sha": "99f681942ce9f6e3e36b9af91fe928afe7711122",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "719ab6a541474baee8143b3f3b23023804393dcf4500d00c0d347e72c6eb38d6"
+  },
+  {
+   "path": "helper/internal/agent/arrange_test.go",
+   "bytes": 4497,
+   "git_blob_sha": "c9f9b93900a1292518b296fd2ee7488e044d45f1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "12565d36d726f82cfb7142e98c86e8e831bdf8a90b36a60cdff386f3deee5677"
+  },
+  {
+   "path": "helper/internal/app/fingerprint.go",
+   "bytes": 548,
+   "git_blob_sha": "78cae745c83da4592f8c28ac8a3b7330f2161d02",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f74bb0c42463805412b606532e07f9ce0d54026fc0bef8114c5b4fd81540d641"
+  },
+  {
+   "path": "helper/internal/app/runner.go",
+   "bytes": 4134,
+   "git_blob_sha": "08625a16feeb0dc42c4ff33dbb348ef08172b183",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c4038af05f5db133bb339e7167a17ccc6c36201c4b4094e42ed6cefcabc15127"
+  },
+  {
+   "path": "helper/internal/app/runner_test.go",
+   "bytes": 7368,
+   "git_blob_sha": "cf400727d1480ff915855694a62fd42795444505",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b267d65d7dffa099e1c1502e15743b856b4ac1aa7acc0fe1946f5e485bde0640"
+  },
+  {
+   "path": "helper/internal/demo/demo.go",
+   "bytes": 5189,
+   "git_blob_sha": "beff2a10548a806b174bd96de44dcc701d2618fe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6ef0761fa4e1dcb6aa63f2f79a6ed2dc92c78340175ede2bee1a51c1199ba283"
+  },
+  {
+   "path": "helper/internal/demo/demo_test.go",
+   "bytes": 4517,
+   "git_blob_sha": "315f2e9265e730f8f3ed0dda08773d7300455d32",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a28f030a21938f29727f667f3089e5df205bf14de5abe607f31db16dcdc3c731"
+  },
+  {
+   "path": "helper/internal/detect/claude/claude.go",
+   "bytes": 7206,
+   "git_blob_sha": "0caa808342cafc25e1fc23908ddf5a4c5dd2a53b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9ea81256db1fde1ed25e17b7c634f718b3f3b3579cc6e0cd0625726b1481907c"
+  },
+  {
+   "path": "helper/internal/detect/claude/claude_test.go",
+   "bytes": 12994,
+   "git_blob_sha": "550bd6b96b6428c977883a2683c9f206032a8e84",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "00eaccd4e202c525ea23be38e03a31fef8be92d14ad903ee29f198d4d6fe82b2"
+  },
+  {
+   "path": "helper/internal/detect/claude/transcript.go",
+   "bytes": 3185,
+   "git_blob_sha": "3db58add43d8b677ec0aa81d5cae20ffa8d3b773",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3b01a526ea3834f7fa5720de25dbcb6a600edf8da5e670a85aea52c2b1b3a790"
+  },
+  {
+   "path": "helper/internal/detect/codex/codex.go",
+   "bytes": 9979,
+   "git_blob_sha": "16e44266b6b632d7c716873009a55d8c7f7e3d0b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a8ab495e2c85994821959017596c868e68f75cfb23b7417fac97dc1682699d55"
+  },
+  {
+   "path": "helper/internal/detect/codex/codex_test.go",
+   "bytes": 19814,
+   "git_blob_sha": "e2b272d57e33dc541d28a3e6963072d31d53f2d0",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "21f8e21b2bca331769904f39304c42c707714c2ebbab6b55663f35c755455117"
+  },
+  {
+   "path": "helper/internal/detect/codex/rollout.go",
+   "bytes": 5051,
+   "git_blob_sha": "2a30de2bc94fb4645076978be82de1c35949245b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "21ddd70f0dec34dbffbb0dcd7a121618fb8b27ec3d80a12b453852c0e7a63be4"
+  },
+  {
+   "path": "helper/internal/detect/codex/sqlite_store.go",
+   "bytes": 3546,
+   "git_blob_sha": "b660ab0c4ba157fa9c1bac61efd461f427133833",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fd9fabeca0fbab9514894bab7bfe48469859afbdae15cecdf42bb1f5733ca7bf"
+  },
+  {
+   "path": "helper/internal/detect/codex/sqlite_store_test.go",
+   "bytes": 4594,
+   "git_blob_sha": "c30fa43489b1504e00af0b3a59bbb8966570c90e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d1e94cd92f45dccc74c944655ff89beb3bef69ded9699b275145accebced6542"
+  },
+  {
+   "path": "helper/internal/detect/detect.go",
+   "bytes": 1367,
+   "git_blob_sha": "3f8f9e029303609ca66dec6e5cec2aef7898e212",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "831789dd6b6add7eb1d78f55eff9827c63c3882d352e440989712eb8013fcaf9"
+  },
+  {
+   "path": "helper/internal/detect/detect_test.go",
+   "bytes": 1921,
+   "git_blob_sha": "7e6dec71c8706c9487d57a0dde1c328c2f01fece",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "16124c7f0815073395687bc4d6a38bbbbfee561412cb37b3b3dcb85435426df3"
+  },
+  {
+   "path": "helper/internal/detect/opencode/opencode.go",
+   "bytes": 8437,
+   "git_blob_sha": "84d6be22fd40195ea51f701a005d16fc735badf3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d71505fb3aa11b59ed6fdbcb4c61e2ca0a07df12a7005984011d309b4c4d0b2b"
+  },
+  {
+   "path": "helper/internal/detect/opencode/opencode_test.go",
+   "bytes": 13420,
+   "git_blob_sha": "1ef0ade9bdb3d6bc54f399418c37ee5577eda354",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "bc594a3052f32cbc3e3f69a47ed6cc1779ab964d66f591dda2cce4454c1a5ec3"
+  },
+  {
+   "path": "helper/internal/detect/opencode/sqlite_store.go",
+   "bytes": 8386,
+   "git_blob_sha": "0a29519ee46f3a4e0bb7ca85eea7a180b622f8fe",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "2d98f1f9ff9cfc52a8f752bf1f817d7fea31c02966230714c6b9a7c26d8c1433"
+  },
+  {
+   "path": "helper/internal/detect/opencode/sqlite_store_test.go",
+   "bytes": 18344,
+   "git_blob_sha": "82ef9d21f340cd4651c30f105b7686d5cdce44a7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9ec5399c94630db956d9365564b6ce4b121309a505b6a545250902152f7b6f19"
+  },
+  {
+   "path": "helper/internal/detect/opencode/tabs.go",
+   "bytes": 2945,
+   "git_blob_sha": "8d823f8db471be129ff0c23b9618de39f86e8188",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f84e4a2d3a3421cbb3298c1389f8117f9e9ece628c77591f162ce557147e7ca1"
+  },
+  {
+   "path": "helper/internal/detect/opencode/tabs_test.go",
+   "bytes": 4620,
+   "git_blob_sha": "15591a11c7cc6a96eb2c3f6ddeb165eb7fd1cd6a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "58c56c2902e1f5adbcf5ba4e8ef83c94989483a40a1e47f38704391a24ce7d0e"
+  },
+  {
+   "path": "helper/internal/detect/tail.go",
+   "bytes": 624,
+   "git_blob_sha": "db56b792f860dda17621c06d9f094558629083a7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e977fb08285a2c8af1d1b882711625c9632292fc5026fa78d3ad2d4e0db1577a"
+  },
+  {
+   "path": "helper/internal/detect/tail_test.go",
+   "bytes": 819,
+   "git_blob_sha": "e111b006a616f3a40d8831a3caae5cf796582c01",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b7af86c34551d01132d8ec68014d179ff1d74bb9e4cafd50c7f1ba97c305ba81"
+  },
+  {
+   "path": "helper/internal/detect/zcode/sqlite_store.go",
+   "bytes": 4431,
+   "git_blob_sha": "d48ea5434c6bf0afc79008fff9e277be32990044",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9842a4446d489b3c18a71f8ae17bec4992baf1a085f982d6762090cd384b7520"
+  },
+  {
+   "path": "helper/internal/detect/zcode/sqlite_store_test.go",
+   "bytes": 9186,
+   "git_blob_sha": "b193b5f71421954e8fe79111b5a1a34ed3603527",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7a0fcabca9fcf837144b9a45584e8f33f72aabe8c98ded740e4146df04105801"
+  },
+  {
+   "path": "helper/internal/detect/zcode/zcode.go",
+   "bytes": 9364,
+   "git_blob_sha": "8f09188695a31bc2a9724b11fb21fb4847211b21",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ed23d3a2f79891050cb0a020693e4cafbe763de1abfb5c7ce04bb68634fb9984"
+  },
+  {
+   "path": "helper/internal/detect/zcode/zcode_test.go",
+   "bytes": 13044,
+   "git_blob_sha": "859512a6a99dcc94cef4004bfd7b4b5114581703",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d2ac445dface2240f62000b26d2e829050e53ad8f61143a335a398dbd518ae51"
+  },
+  {
+   "path": "helper/internal/device/device_test.go",
+   "bytes": 13940,
+   "git_blob_sha": "71a8da6ef763463993ffaa1809371734af4f1117",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ef74ad87dbeca9e2ea25f94ee0df0ee49b80a4794cc9736663c5150b2675491e"
+  },
+  {
+   "path": "helper/internal/device/display.go",
+   "bytes": 2817,
+   "git_blob_sha": "821f621c4c2ab1a80f7fd759c5ca606c37eb4a35",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "0e0fcab4d1cad590e829df0a403b15268eacbd14d23695594d0c6cf8383094eb"
+  },
+  {
+   "path": "helper/internal/device/manager.go",
+   "bytes": 7801,
+   "git_blob_sha": "4f9182ccfefb227e5ac5bca2d433dfada4eabe22",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ffe292e259e8009bf48c48710cad866904893a0c5e92ebab7b159ed8ee3a49c7"
+  },
+  {
+   "path": "helper/internal/device/port.go",
+   "bytes": 3379,
+   "git_blob_sha": "576f1261d2dd8d1b1dc1f780b0686df850811b10",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7a95acd975d6496f96f4c5a64817143a4d51b3ad0651341836978f401dc94716"
+  },
+  {
+   "path": "helper/internal/firmware/firmware.go",
+   "bytes": 1180,
+   "git_blob_sha": "158f476b8eeec0256ee6aa945f6c9a576652abb4",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "42efc4b396446c36e5bf599a86d8891892d7160cb031ff0fb28c634a7b93c51a"
+  },
+  {
+   "path": "helper/internal/firmware/firmware_test.go",
+   "bytes": 1929,
+   "git_blob_sha": "02487158175197f3d737ac7d570a1342ad9fc5a7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f3d499a3539c213dfc80a0c3df17ce5a7a0aa38786fb89998af179af164a2233"
+  },
+  {
+   "path": "helper/internal/firmware/images/.gitignore",
+   "bytes": 106,
+   "git_blob_sha": "043d47a87c79d6e5d186001fe81c8d669b7ed204",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ea59d9e5047936a9f682ff4f4d618cf9c363a76228ed5838994ba5ace2e54dd9"
+  },
+  {
+   "path": "helper/internal/firmware/images/README.md",
+   "bytes": 601,
+   "git_blob_sha": "21525ee6f390b1828095ed872813aca9d0d3743f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "3d931d927de2c76596c61c7f9932a763c190c1020caff0ff161a70befc1921f7"
+  },
+  {
+   "path": "helper/internal/flash/fakerom_test.go",
+   "bytes": 9024,
+   "git_blob_sha": "9127443436dd77659a5b135f8989c674de791aee",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c6c0e8e4f15da48fa64d8f370b114f1b5e482597286e2a68c08bfb1b0ff9402c"
+  },
+  {
+   "path": "helper/internal/flash/flash.go",
+   "bytes": 8852,
+   "git_blob_sha": "78aef43d9e2f79b9df2bea809d0decfe22f880fc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "818f7e07197eb9a651199e634e706183b680efbc7ea397e0fa443de2e24a4e95"
+  },
+  {
+   "path": "helper/internal/flash/flash_test.go",
+   "bytes": 10104,
+   "git_blob_sha": "87e89ff559d3608711b9333df02177ae8adc7a7a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "04764776e99e7060093beb340d88a789113be88e9efa2c71759c77cee96f099c"
+  },
+  {
+   "path": "helper/internal/flash/loader.go",
+   "bytes": 7668,
+   "git_blob_sha": "79307eb097969ed0dafca5b6009988f0b6ca7235",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "46cdca61a885922e527eeead616979bc0f2bf88378caeb61684ab3adfab725e9"
+  },
+  {
+   "path": "helper/internal/flash/port.go",
+   "bytes": 2191,
+   "git_blob_sha": "ae4bd3aba6e45585f33592a28d95105abaa03815",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "fe28d1b34d29ccaa2dd46926a0c9d26eb9ff364c5f36b05ed416d11b487338cb"
+  },
+  {
+   "path": "helper/internal/flash/port_test.go",
+   "bytes": 1072,
+   "git_blob_sha": "74ffedb0cbf27ca0462b82204a016924bc6eb1d7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e8daf77367fc6b360c42869564e17cc0ee8b05c382a532c9763f40851af4940b"
+  },
+  {
+   "path": "helper/internal/flash/reset.go",
+   "bytes": 3097,
+   "git_blob_sha": "79a90d61763969eababf49be1685691e6e964dcb",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7e745298910ba70a395f17c9eeac8b7222df8075eb3987d1269662449e30e4e7"
+  },
+  {
+   "path": "helper/internal/flash/slip.go",
+   "bytes": 2635,
+   "git_blob_sha": "feedf8e892f6476019f28066cb01f16abb3bc141",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a9e41f6bec129da2c4c7f9ba61cf95531ab4ddd4baba17a0a4b8b0cdbacf88e9"
+  },
+  {
+   "path": "helper/internal/process/process.go",
+   "bytes": 1558,
+   "git_blob_sha": "ca3219449f71cc0a3ca6ff3374f4ca7e6f82ce2f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "87b67f58b5a3ab262c3d288c0dc8fda05cb3da003d39415e0d237ca952ce1a09"
+  },
+  {
+   "path": "helper/internal/process/process_darwin.go",
+   "bytes": 2921,
+   "git_blob_sha": "a96064c2e43c00c3c4a042630861bd874a8aa500",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "9a6ab2b910f26b8b56215d9c1fd47b621db7cefe1f958010c424c754016eb7ce"
+  },
+  {
+   "path": "helper/internal/process/process_other.go",
+   "bytes": 2130,
+   "git_blob_sha": "f083ebc863ec19701c8e5808b02dcb85179d51b6",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4f33cc1aa768f101dac0985313d7b4bbfe2b89219fb6ae3b8ad3f0888b021441"
+  },
+  {
+   "path": "helper/internal/process/process_test.go",
+   "bytes": 3160,
+   "git_blob_sha": "27fe1bb4c16543bd5d47ba084cdb3bcafe2b7d0b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c90beb9d3c06b3549e4b3c798bbdf39c314b69ccd6ba94b283a952c2adaaec95"
+  },
+  {
+   "path": "helper/internal/process/process_zombie_test.go",
+   "bytes": 1482,
+   "git_blob_sha": "8707de572671ff71b0dbc198349eeba4bbe746c2",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a30ccd5607e6d54928a553a888f0074e6edebf792b411eb82d225b6168778337"
+  },
+  {
+   "path": "helper/internal/protocol/protocol.go",
+   "bytes": 4677,
+   "git_blob_sha": "f943af912bc738765f8f4b49192b9641df5bffb1",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4162b889980954f687c262455ebac506036a80c78d6c41e79d154c776d6a1851"
+  },
+  {
+   "path": "helper/internal/protocol/protocol_test.go",
+   "bytes": 6509,
+   "git_blob_sha": "51dc6d8398a7ed24f1e74cee2d52c95c2deda978",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7f5ce6a718faa8d15823bd15d98917401537f89a96fa22725302b5acf847bf63"
+  },
+  {
+   "path": "helper/internal/protocol/version.go",
+   "bytes": 1693,
+   "git_blob_sha": "e8091f4b90da07c018bdcfe0351ca4be2e3e4331",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "34f123dc32420dbf24f960adb21a43f6dafcb7c99bd25353bc7de3280ca5506c"
+  },
+  {
+   "path": "helper/internal/protocol/version_test.go",
+   "bytes": 2849,
+   "git_blob_sha": "0445d62119febc0121d36fe0459c73ef394e2790",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e9d250cd6a7bec1d42f750a45c5f483c8aa48a526a28b544716d387cb9546eaf"
+  },
+  {
+   "path": "helper/internal/service/.gitattributes",
+   "bytes": 137,
+   "git_blob_sha": "dd6d7626c5880d85160fd04b744541c16dfe6f9c",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ee345f494f23526bdd21e3a5c56f1f1b91f76308fb2c07008ab1eaa941a22ded"
+  },
+  {
+   "path": "helper/internal/service/exec.go",
+   "bytes": 530,
+   "git_blob_sha": "b1c83b4094e2d7c5fd111621686ed6e11bfbe983",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a55a0070ee7daca5151e2cda2a3dca07963269c4d6844523312d8d0b150d6d72"
+  },
+  {
+   "path": "helper/internal/service/launchd.go",
+   "bytes": 5337,
+   "git_blob_sha": "4752bab6a0488eb7e9e2b407eb32e6ea838f8e3d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "ddf368862cf2dbc22f6555924260017bec634b0696010f6dd3829c1befc2fc88"
+  },
+  {
+   "path": "helper/internal/service/launchd.plist.tmpl",
+   "bytes": 571,
+   "git_blob_sha": "391e7e8cbf7dfa378fada3234171a9849e418705",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "778a7041359deabcbdeabad5a2f729dacacbd6a9e9e2d5a7dcd375c1e6707d8b"
+  },
+  {
+   "path": "helper/internal/service/launchd_integration_test.go",
+   "bytes": 2473,
+   "git_blob_sha": "13d87c2a0fcd1608deeab786059f5970ba5add1b",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "18d854ff757f0a90142a416dadc0e2931be748e45d8be694ccf9bd7e78d178a4"
+  },
+  {
+   "path": "helper/internal/service/launchd_test.go",
+   "bytes": 9003,
+   "git_blob_sha": "bef2db6d0ea7158ae14770c659a02d414c69037f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "eb1fd2bbd07f94da13ebe0778a994f21ea00ed35bc9ee49004fc2bc52b02607d"
+  },
+  {
+   "path": "helper/internal/service/service.go",
+   "bytes": 7055,
+   "git_blob_sha": "55264cc3560540714a9391b861e206b8d0d23058",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6714830284f16ea0ec0066d90562d3d61e1e415a253d571d8ebb1776bae9ffa0"
+  },
+  {
+   "path": "helper/internal/service/service_test.go",
+   "bytes": 5374,
+   "git_blob_sha": "e1fa686728a052c0e9a40bb5814ccc93d4836da3",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "719c1cd6d3d663c335253d8df10ca618cfd0dd5102d19cd7b143d3ea97d451f0"
+  },
+  {
+   "path": "helper/internal/service/systemd.go",
+   "bytes": 4966,
+   "git_blob_sha": "0751bb18988e515bebf85efd15610edb5f82394d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d0eaa12e54419e875e6fe5aa24dc40b711256bea2f9004f2a74e154a37d12c78"
+  },
+  {
+   "path": "helper/internal/service/systemd.service.tmpl",
+   "bytes": 314,
+   "git_blob_sha": "6b06fd4481febd4cb2ce4ecad18ff4205a306fe7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "a8414a08f9d01bd2add594a48445dbc9cfb52c2f3cb7c0df732088bd1dd2ef74"
+  },
+  {
+   "path": "helper/internal/service/systemd_test.go",
+   "bytes": 5734,
+   "git_blob_sha": "ec5394148f528ba052600ed2732883a12496d935",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "b290565b2cf07807d789340e0ec8e7b631728769cec3a2fd336fb3f61a5b6b84"
+  },
+  {
+   "path": "helper/internal/service/testdata/launchctl-print-crashing.txt",
+   "bytes": 631,
+   "git_blob_sha": "5dbec1268da596ae9fc1f280a2ac0ce833a18b6f",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "36b23a80d3f79b702844cb7e5806a75b33527e9e2d1358e64a57675fe45cde70"
+  },
+  {
+   "path": "helper/internal/service/testdata/launchctl-print-running.txt",
+   "bytes": 875,
+   "git_blob_sha": "d72c27d26d50d96eb72a4b6ad7d31e885db546bc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "d76c093fb220238d46716e5263358bd2df22f9163b0dfea513b8819aa6c9fef4"
+  },
+  {
+   "path": "helper/internal/service/testdata/managents.plist",
+   "bytes": 706,
+   "git_blob_sha": "22646a9aecd2dbadaf4db74a6fe872f11bd3abde",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4a5066fdb8e8d828f10bf8a2152b248de2d60eb8639d8c7aee3cdcdf51bf1642"
+  },
+  {
+   "path": "helper/internal/service/testdata/managents.service",
+   "bytes": 330,
+   "git_blob_sha": "7acc14fbdf2cd18213fca9fc0c68896e7012f226",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "42895c3e4a8484e73da654e94959ce4301f69d9c7b5a4ba9b0d0f452db999183"
+  },
+  {
+   "path": "helper/internal/service/testdata/systemctl-show-crashing.txt",
+   "bytes": 354,
+   "git_blob_sha": "52379a1ad515c798699cbf9854df0db9e9cb27f7",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "e337188d0417312aedd48f0f729e9b05f18a3d0376a312fdaedc31c4caadddcd"
+  },
+  {
+   "path": "helper/internal/service/testdata/systemctl-show-not-found.txt",
+   "bytes": 102,
+   "git_blob_sha": "a0c04881e50367e8400fa2f2bfc6f38ce473d23d",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "c48fd35001c0d724cb64ab557694e77ef007388c5773c6f21ebdda4f7faa9949"
+  },
+  {
+   "path": "helper/internal/service/testdata/systemctl-show-running.txt",
+   "bytes": 302,
+   "git_blob_sha": "4aa4e3c2469b11c4c2aa0184dcbc0ee63043dc41",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f0490acc09c3bcfb6aff68a0b0aa8d2607f20b3a2e2f10d1f994ca5d1814d079"
+  },
+  {
+   "path": "install.sh",
+   "bytes": 3042,
+   "git_blob_sha": "dafbe3b6b8f57348b2244602b438b9e777c61495",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "83146229cc20635469658ceb95f1c03c32fc6983cc845636f4f926e7a0ae01f2"
+  },
+  {
+   "path": "protocol/README.md",
+   "bytes": 1721,
+   "git_blob_sha": "ab686f5fe1523f70c3ad07e446865e2cefb01477",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4a02d4c438d7866f994a9ec3ea187f98c1afc4214cc2e112dc0e59be82ab32c3"
+  },
+  {
+   "path": "protocol/fixtures/invalid/malformed.jsonl",
+   "bytes": 2072,
+   "git_blob_sha": "37953bd41f31a4630bacc5faaeb18e3a79fdc242",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "69255726b3b8a7facf69c40ced10925ed6a07dfd4b41337607836e59367d861a"
+  },
+  {
+   "path": "protocol/fixtures/valid/edge-names-and-unknown-kind.jsonl",
+   "bytes": 404,
+   "git_blob_sha": "0ce44c25f96c019a29bb674789fc739f4ead7167",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "55dc4f7369b4f016bdaf9b30c8660452c859170e8afbcbc48193b6b7703adda7"
+  },
+  {
+   "path": "protocol/fixtures/valid/empty.jsonl",
+   "bytes": 59,
+   "git_blob_sha": "20ab66b2fbc4ef3d24223c2fb702a2ebfc9c2076",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "91fb4c7125a0b3a60f8fda4a44fa57f9e18e29a9d5c5a2702ddafcb1da908745"
+  },
+  {
+   "path": "protocol/fixtures/valid/hello-probe.jsonl",
+   "bytes": 20,
+   "git_blob_sha": "f8db9504e2415f0efd3b224366e5d5b0f7510254",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "6ed38b44f937d8adaa22b389798313e390b7d02e2a1f016c2cb8958304f914df"
+  },
+  {
+   "path": "protocol/fixtures/valid/mixed-four.jsonl",
+   "bytes": 463,
+   "git_blob_sha": "54bcd8053ec07add03f86656202b6f5590a7322a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "4e8432b999ffc458f4623f5a64a522fd8b35b0add57da3a01453318e64f3a155"
+  },
+  {
+   "path": "protocol/fixtures/valid/one-working.jsonl",
+   "bytes": 209,
+   "git_blob_sha": "45f6347cedba1e879c8fa61fade87d19997b6ccc",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "47edc00fee06cdb38f23a2e48a13f2b1b701890cd66f19aed0da51fcfa9ff50a"
+  },
+  {
+   "path": "protocol/fixtures/valid/showcase.jsonl",
+   "bytes": 719,
+   "git_blob_sha": "9c02ddf3b18348eaac070d92e56d3ebabeee890e",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "08547202ff090f14d7d8d446cf95535c7de73e90cdda2cf749e4d43ca834a654"
+  },
+  {
+   "path": "protocol/fixtures/valid/twelve-plus-more.jsonl",
+   "bytes": 1024,
+   "git_blob_sha": "5ad2c7ca4b0636119dd01314ce873b98af0e7d9a",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "374455afad005c36d902e0fec7ba7978e09ec1405d5663bbb2ca5a20d6b8d45a"
+  },
+  {
+   "path": "protocol/schema/device-message.schema.json",
+   "bytes": 982,
+   "git_blob_sha": "291f233e30ef4d520d3237d67f3024e8a216f803",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "7fd0f472b0d795062adc473ce5bddfe3707d7b184d7ea0474264c4e2d6c5f7a3"
+  },
+  {
+   "path": "protocol/schema/host-message.schema.json",
+   "bytes": 2599,
+   "git_blob_sha": "b5c5e4f54478d8de59f52bc28dd3b3c0b7b9ad79",
+   "blob_match": true,
+   "lfs_pointer": false,
+   "sha256": "f931f79f9fc3041a9e58a176e4416d87f49796ec282d03908193427de02f4ce7"
+  }
+ ],
+ "all_blob_match": true,
+ "lfs_pointers": [],
+ "symlinks_not_mirrored": []
+}
