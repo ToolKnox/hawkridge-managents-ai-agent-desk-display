@@ -126,6 +126,7 @@ Start with `managents service status` (is the helper running, plus its latest lo
 
 ## Bill of Material and build guide (PDF)
 
+- **Bill of Material (web page):** [open in the browser](https://toolknox.github.io/hawkridge-managents-ai-agent-desk-display/bill-of-material.html) - click straight through to each part.
 - [Bill of Material (PDF)](docs/AI%20Agent%20Status%20Desk%20Display%20-%20remix%20of%20managents%20-%20Bill%20of%20Material.pdf) - every part to buy, with shop links.
 - [Build Guide (PDF)](docs/AI%20Agent%20Status%20Desk%20Display%20-%20remix%20of%20managents%20-%20Build%20Guide.pdf)
 

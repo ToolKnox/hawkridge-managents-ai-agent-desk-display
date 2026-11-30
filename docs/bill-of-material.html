@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Agent Status Desk Display - remix of managents — Bill of Material</title>
+  <style>
+    :root { color-scheme: light; --ink:#10141a; --muted:#647080; --line:#d7dce3; --soft:#f5f7fa; --dark:#0f1724; --accent:#d95f21; --link:#0645ad; }
+    body { margin:0; font:16px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif; color:var(--ink); background:#fff; }
+    header { background:linear-gradient(135deg,#0b0f16,#182334); color:white; padding:2.5rem min(7vw,5rem); }
+    header p { margin:.3rem 0 0; color:#cbd5e1; }
+    main { max-width:1180px; margin:0 auto; padding:2rem min(4vw,2rem) 4rem; }
+    h1 { margin:0; font-size:clamp(2rem,5vw,4rem); letter-spacing:-.04em; }
+    h2 { margin:2rem 0 .75rem; font-size:1.2rem; text-transform:uppercase; letter-spacing:.06em; color:var(--dark); }
+    h2 span { color:var(--muted); font-weight:500; text-transform:none; letter-spacing:0; }
+    .meta { display:flex; gap:1rem; flex-wrap:wrap; margin-top:1rem; }
+    .meta a, .meta span { color:white; border:1px solid rgba(255,255,255,.25); border-radius:999px; padding:.45rem .75rem; text-decoration:none; }
+    .summary { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin:1.25rem 0 2rem; }
+    .card { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:1rem; }
+    .card strong { display:block; font-size:1.8rem; }
+    table { width:100%; border-collapse:collapse; border:1px solid var(--line); }
+    th, td { padding:.7rem .8rem; border-bottom:1px solid var(--line); vertical-align:top; text-align:left; }
+    th { background:#eef2f6; font-size:.82rem; text-transform:uppercase; letter-spacing:.05em; color:#384252; }
+    tr:nth-child(even) td { background:#fbfcfd; }
+    .qty { white-space:nowrap; font-weight:700; width:5rem; }
+    a { color:var(--link); }
+    .primary-link { font-weight:700; color:#a44416; }
+    .muted, .empty { color:var(--muted); }
+    footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2rem; padding-top:1rem; font-size:.9rem; }
+    @media print { header { color:#000; background:#fff; border-bottom:2px solid #000; } .meta a, .meta span { color:#000; border-color:#999; } a { color:#000; } }
+    .more ul { columns:3 220px; padding-left:1.2rem; } .more li { margin:.3rem 0; }
+  </style>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const refHost = (() => {
+        try { return document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (_) { return ''; }
+      })();
+      const inferredSource = params.get('utm_source') || params.get('src') ||
+        (refHost.includes('printables') ? 'printables' :
+         refHost.includes('makerworld') ? 'makerworld' :
+         refHost.includes('thingiverse') ? 'thingiverse' :
+         refHost.includes('github') ? 'github' : 'direct');
+      const campaign = params.get('utm_campaign') || "managents-ai-agent-desk-display";
+      document.querySelectorAll('a[data-affiliate-link="1"]').forEach((a) => {
+        try {
+          const u = new URL(a.href, window.location.href);
+          if (!u.searchParams.has('utm_source')) u.searchParams.set('utm_source', inferredSource);
+          if (!u.searchParams.has('utm_medium')) u.searchParams.set('utm_medium', 'bom_page');
+          if (!u.searchParams.has('utm_campaign')) u.searchParams.set('utm_campaign', campaign);
+          if (!u.searchParams.has('utm_content')) u.searchParams.set('utm_content', a.dataset.affiliateProvider || 'affiliate');
+          a.href = u.toString();
+          a.rel = 'noopener sponsored nofollow';
+          a.target = '_blank';
+        } catch (_) {}
+      });
+    });
+  </script>
+</head>
+<body>
+  <header>
+    <p>Bill of Material</p>
+    <h1>AI Agent Status Desk Display - remix of managents</h1>
+    <p>Clickable browser version for ordering and build planning.</p>
+    <div class="meta"><span>Revision 2026-11-28</span><span>5 rows</span><a href="https://www.printables.com/model/1935316-ai-agent-status-desk-display-remix-of-managents">Open 3D model listing</a></div>
+  </header>
+  <main>
+    <div class="summary">
+      <div class="card"><span>Rows</span><strong>5</strong></div>
+      <div class="card"><span>Total quantity</span><strong>11</strong></div>
+      <div class="card"><span>Updated</span><strong>2026-11-30</strong></div>
+    </div>
+    <section class="category"><h2>Electronics <span>2 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>LCDWiki 4.0 inch ESP32-32E display E32R40T (480x320, ST7796, resistive touch)</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoyzINsoeW3zooIw14JXvlfK6MetFQQgnS7PXKQMgXTwpoLSCW10WdZ792Sthfujv053BunKBM2m00oxJ5o3ci6bZQVU4hcUWpVhT3OnyGlpAJtub3ybRzkQpmtZnL74dODzURUSCRWYcR59uQ1N8qatarlZNUuhmW8Sr2h6B6jYMhpNQCcyrUcR1xqSZdYF1Kf4PlSnyRdnmagpqb27ZEooYvz7H5k7y5HUUfkW7pkLSrtqt5esSTPbrIDldjmbEfQUddME2gfYX22erqq2r3a7rLd5CS80qHLjIcQKYTRDnxZMjcDqwH2GTdD93VXGOHk6uMdLaRTwOqMZDJCTmZwiSw1HDMV3FJyRl6rHp8LL0bc9iKWqp9TKKLxeNkJfIhlUV2jsoxuix6hJqMxeHjKaOo5BanbfTGcUOBWtnW8pxT2SI7h4LeQO2NdYJFyFounjqeX7D2CWX5hBGf6TcCJ6tTkPXoeOTDg4GE6YPgXyeKn9L8k1Eo4aIxNDvm1X7BL1zllCiwrvgFg3bi8qfRmBAZaRCQrrp88sssmgfLwXQB7VpyyVJyqTWklfkz6i2H6WclofrDfjPkexQHkNQRvNJzcRPwxj1DyTkgJRP5LrLeceED1LLzr2yosy2yVZhELXrnOEkSVXiM92uyAGppA2XysUOrwTr8TphhfwzEigkDStutijydcMKjuWacLGfqHcTgiLPhcLMSiIGFVo8kbF17WJR2cm0lHtPfbw6Orm">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/siBUAMD">Amazon / Geniuslink</a></td><td>The only board the firmware and case support (upstream docs/build.md).</td></tr>
+<tr><td class="qty">1</td><td><strong>USB-C data cable, right-angle plug</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoyzINsoeW3zooIw14JXvlfK6MetFQQHYWLVAW8YQpfguXUWBcciI0rt1VyE3rKYrSZb8R0QFyGkgYZm70MQP9z8E1mX3Wh1GJKBYpSLg346dAJMTYgrFQmhaut1wwhz9ImrjiRj2XzRojtN0lz6eYd0ZfANOYLPdugv14PhvlpHA85XjOoBVykL2gQRNeB7cDCujIzOL0nknCzaLNcT6jixWEw7pSJuVDWTpy3qLiLAHW0e0pjdUbUDrI7B80FVPJjj8Ck9wUIIrSRJzhFoFvCThDj16q0PgC2gTIBzYcl7I7nGTRCpVGLZHIrXM8pm5VVLmv5y2zaMt54GiCTkJJS4DPpFqgJXxnl9rcoLVsrDqGm3vtdnIQr0dV1MBbRYq1FK8BvX98uhezBL1cA00MBqKyC4Ep8DSIFHhPnrl4L0UTM0iBBYFeJf0PmiXFsGdktqKWF5EPeExuZenRnge7H2Xsn0m78MkWPGgnHQAzqVIPglUjjwFon0p0mZfz0NBK51VB8X0evjSjrMgyzaccsfQzEa60VUP0dCldMLbvOQ1YhtWe606qkC6uCv8GLFSxpC4Y6e6pZ5O1kBTZq4Ee6jNINUjwfs6AfJQnI6doIpQhrncMp4SAEasH2xd6B9iVGlCBRFakIhWh5wk7IOcwLu2C767TG6wRCp0zqmKbkt8AJe7PA15lcpRqWm1aqa3wRIHiqncoh23cnnCmV1xBVGP20V6j50AumOuOILq50h">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/xePl5">Amazon / Geniuslink</a></td><td>Must carry data. Plug overmold up to about 13 x 8.5 mm fits the side opening.</td></tr></tbody></table></section><section class="category"><h2>Hardware <span>2 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">×4</td><td><strong>ST2.9 x 9.5 mm pan head self-tapping screw</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoyzINsoeW3zooIw14JXvlfK6MetFQQipqBtcfRewuAAGPoz96zLjMav28unJFaUC1yyJpThKUtutmAYP1OYLAcT25x9PDfOFxCziPYZPs816HuXmMNcgbrOInYfykFgMmts4qSQIuRCec2tuJPvqIcrhs0AihqQiTRJCODeDWPd79DwKLTTpeH0iiytyTucnBxxqKi9wC90b9NKnnLbpSKJ3KByR1CUrb5Xnw6Dr03MhUBV8tg38eKZberVCgeSn17fOsPySGzQQXuH4pSBJNKbFvOKkzkTwYch3ORMw4RMKyfCuShuLBeTIY2jypMXyWICmQ1V9qHemzl9W1aT5xVIONsawiLakJNivEGZtnEyxB4zRhIwH9MGtyPg1FTyxIP7z1HFj1n8DWHcZdcB9w1oAnmR73NwFEVWZUDjRO5omnGKWU1T2OGZwkSCYQpqmFJBQzTrXREZzeyXLMwTHLrOeQXVlFpmOZ8YJuHQ1QOq41e1HdIa6gwOtvxueRaFs4VGEuhrhIZsa9yObu5RnndWvE84aKdikSu5TuhH4tnGATf8MfpE1FvpziJoUHspNMbp0rQaJuAawRll9An8hCsS2UzCfkPioj7a0hlWIWLZCBz8owmXhCalzmG22DJ8ubxt7dt8lcvubpwfHH5YmEOYd5OPhe2yUaC2Rr52ldcPL2AekzucnL0xMTeFbLIrgtMkcwTfA7Gwsaa7fGJcszjbbWXCQiguPHH65w3qHJ8Z">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/TMQj7Gp">Amazon / Geniuslink</a></td><td>Bezel to body (DIN 7981 type C).</td></tr>
+<tr><td class="qty">×4</td><td><strong>Self-adhesive rubber feet, 10 mm round</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoyzINsoeW3zooIw14JXvlfK6MetFQQHhuall8uy8qAYgwiD14PUvI16JYnQCAwrknNS2wAIoCRTRPKpKsURgJDNTMRz6RIEMQ1TyBD8CwL3jd3Bcnk0bYEepFRkxh2wj9aWMopNaIRlwO6t7HJXS026qv7V5wvJHDQgNjUt5Y6Dem9pd5VN4FFSnvT1DhGdVKIj2dXnMmJmKEPtkVe0Sze1rLDKlPEmYJLgIuDb2ikJmVPsZOCm1rXIoc2u0VCtojPbMH9XujLTcKjGdD8PzsFVVwi9dAiWiGXb7FPd8D4srVqxSrBVy0sciqkzLIggMNc9ugUgVRiYUCp9o2nkT6BZsCow4pThmkhr6adtrk2SfVnogFJINuD3UGpybU3IvJhFA5tbGO1p1hKfY8NFIN7Ffi1D1UdB6aWIUE1ibqyXaUv7gfz9bwPbtXthwFhu3S7OLtSOvsP8RCfeSHOOmwDTTkMssvBo8Wul82eqmj5RHq919APevzlXYHbflbo43OcOlgc5WiXMfO0ErEJZ5eHpfNio13xUA0GuFM6MosMl1pJKwyVKbtcCMayVqfGfMWgYIFQ4rb5DzkldXMMqrxu7ej9vZB0WrUpzgroD6ua99Ebj22XaHXVpFD7BsGzYZCPdpeFwbg7VSytMm7ZB5T6zFciEQswIhBQsbwsxALHGy3eyGdfE7hXLSaST1YMmYARNJn9vvSShaKfQlpGt9NgC8sTM4COIYeAIAlfYjM61">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/m9d6a">Amazon / Geniuslink</a></td><td>At least 2 mm thick; stop the stand sliding when tapped.</td></tr></tbody></table></section><section class="category"><h2>Consumables <span>1 items</span></h2><table><thead><tr><th>Qty</th><th>Part</th><th>Buy / source link</th><th>Notes</th></tr></thead><tbody><tr><td class="qty">1</td><td><strong>PLA filament 1.75 mm, 1 kg</strong></td><td><a data-affiliate-link="1" data-affiliate-provider="aliexpress" href="https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoyzINsoeW3zooIw14JXvlfK6MetFQQjGh5TMGlBi2qU7PGPwSpIiUk78AwF5RotpxwBi45NWgNIliETObBASVgZCDTvI0MIW3o3Kmr44ShAEIwjLncsX1Wt9Wwu85v1Bex2XHT5axSmt6GBw1nr5wf3UqFf4oKjy0LBvtVuRzxpT7dHKXnQS2c6d0mPjWG49nosHAF4Uyhg5qcCb9yT9MzLL9GUXBlgGmp57JIr2Xt50ZCLGvID7fwGQZBQvLbNDbOktYay0Il94D6xADae9lAKQXlmoCI3vRReK8xqK7biehB8JyJSs8zEBfy0aZGCwF6qAJlNr5ghKQG3FsUKm306rbTqTGJ9SWtdyH9PsHNPVFyZa0VJ8kc0e7Ui6RzAKMICTNL4ye5yiO0it1UWk4TTPZfK20fZZVPLgXp3tzkeAaA0CaIW5XWn431Kh3DyuO0lRGgTkWS1EnWVdL2gwvmGtft9T7EaY36KZWw43alEIfDDKGvBaLlZ5rICE1yFuzUm3YFuPDAKhh3aqWNcXNGJ3PCf4mmbVPHJgLdCXktH28ocFWgYfcIgKWUrSlcofEzsLyGOySKuJVcdBZzDSWWz7nsyu3NSn6vjaQ67k1867VrsFaqw1Tk9fXF0rbevnqW3iJnG9gsPHx44cIc8nNdjAZB92R0frvQMyORZPsm05H3ZUWJ1KG0Z4fDPLq6el19ZNzstkKsq5Xlp2QHiC2Cn9uAG3eMlekSiPQLt5aPm">AliExpress</a> <a data-affiliate-link="1" data-affiliate-provider="geniuslink" href="https://geni.us/HV4vaRY">Amazon / Geniuslink</a></td><td>Body 72 g or light case 33 g. Printed parts are model files, not purchase rows.</td></tr></tbody></table></section>
+<section class="more"><h2>More projects <span>Bill of Material pages</span></h2><ul><li><a href="https://toolknox.github.io/hawkridge-cubotino-autonomous-rubiks-cube-robot/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=managents-ai-agent-desk-display">CUBOTino Autonomous Rubik&#x27;s Cube Solving Robot (Remix)</a></li><li><a href="https://toolknox.github.io/hawkridge-filament-motion-sensor-centauri/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=managents-ai-agent-desk-display">Filament Motion Sensor for Elegoo Centauri Carbon - remix</a></li><li><a href="https://toolknox.github.io/hawkridge-bitclock-eink-desk-clock/bill-of-material.html?utm_source=bom_page&amp;utm_medium=crosslink&amp;utm_campaign=managents-ai-agent-desk-display">bitclock E-Ink Desk Clock and Air Monitor (ESP32-S3) - remix</a></li></ul></section>
+        <footer>This page is generated from the project Bill of Material data. Links may be affiliate links and help fund future builds.</footer>
+  </main>
+</body>
+</html>
